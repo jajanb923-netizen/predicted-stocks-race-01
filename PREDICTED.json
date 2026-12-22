@@ -1,0 +1,38 @@
+{
+  "handle": "kunyuk-stocks-race-01",
+  "order": {
+    "accepted_at": "2026-12-22T14:39:26.8416Z",
+    "agent_id": "agt_jogdtytoxgsajygs7lkhsvofau",
+    "asset_class": "stock",
+    "client_order_id": "mf1:v6fttxxl7xh4gpa65dxy6eovydqfr6ugl4gdepxt",
+    "event_seq": 287443,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_mhrqgquschhsyeo63kdow7frt4",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "1",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "AAPL",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-22T14:39:26.8416Z"
+  },
+  "receipt": {
+    "agent_id": "agt_jogdtytoxgsajygs7lkhsvofau",
+    "body_hash": "d1208b820ce85ecc2714b2666d00a2d2cd989a727a6ed0be14fc5660549e1bb8",
+    "client_order_id": "mf1:v6fttxxl7xh4gpa65dxy6eovydqfr6ugl4gdepxt",
+    "commitment": "2625bc02e33bc448d3315f92bc1dd276eeb3285cdfe8e0bb0e4c61fb119cde42",
+    "event_seq": 287443,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_mhrqgquschhsyeo63kdow7frt4",
+    "seq": 1,
+    "server_time": "2026-12-22T14:39:26.841600Z",
+    "signature": "6r32B/lBbuiGRLSxLEumt7T6IDRvaS0UCO7oOExbTVC88SsAqjNGEkY0PYmgUxbKd70TRTPzA86fcvXKPWfqDw==",
+    "version": 1
+  }
+}
