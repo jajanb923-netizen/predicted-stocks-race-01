@@ -149,7 +149,15 @@ def flatten():
             except Exception as exc:
                 body = exc.read()[:300] if hasattr(exc, "read") else b""
                 print("flatten err", it["symbol"], exc, body, flush=True)
-                break
+                # one slow retry before market close: a transient refusal
+                # must not leave a stock position open overnight
+                time.sleep(20)
+                try:
+                    r = order(it["symbol"], side, qstr)
+                    print("flatten retry ok", it["symbol"], side, qstr, flush=True)
+                except Exception as exc2:
+                    print("flatten retry err", it["symbol"], exc2, flush=True)
+                    break
             left -= chunk_qty
             time.sleep(2)
 
